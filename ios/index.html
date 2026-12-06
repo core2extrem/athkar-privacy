@@ -1,53 +1,4 @@
 <!DOCTYPE html>
-<!--
-  Athkari Premium: Prayer Times, Privacy Policy (bilingual: AR + EN)
-  THE iOS / APPLE APP STORE EDITION
-
-  WHY A SEPARATE PAGE (owner's ruling, 2026-07-30):
-    The Android policy at /athkar-privacy/ is LIVE and Play-approved
-    after a hard review; it is NEVER to be touched again for iOS's sake.
-    This file is its iOS twin, living at /athkar-privacy/ios/ so the two
-    stores can never disturb one another.
-
-  WHAT DIFFERS FROM THE ANDROID PAGE (brought up to date 18 November 2026):
-    · brand name        "Athkari Premium: Prayer Times" (the App Store
-                          name; the Arabic name اذكاري بريميوم is the
-                          same on both stores)
-    · store of record   Apple App Store, not Google Play
-    · billing           Apple App Store in-app purchase (+ RevenueCat),
-                          with Apple's privacy link in place of Google's
-    · delete-your-data  iOS paths (delete the app; Settings, Privacy &
-                          Security, Location Services; Settings, your
-                          name, Subscriptions)
-    · directions        a mosque's directions open Apple Maps
-                          (maps.apple.com); Google Maps only for the
-                          assistant's place cards and a Google-only
-                          mosque list
-    · no dictation row  the dictation mic is Android-only
-    · no computer       the computer extension (Door B) and its push
-      extension           wake are Android-only
-    · the backup        «Shelby» lives in iCloud by default on the
-                          iPhone, Google Drive by choice
-    · background        no persistent notification and no fixed 12:01 AM
-      location            refresh on the iPhone (iOS wakes the app itself)
-    · own cloud         saving to iCloud Drive is iPhone-only
-    · Settings name     the app shows as «أذكاري» in iPhone Settings
-    · fonts             no web font (no Google Fonts on either page)
-    · Last updated      1 December 2026
-    Everything else (identity, retention, security, the AI-provider
-    table, attachments, children's privacy) follows the Android page.
-
-  WHERE IT IS USED:
-    App Store Connect, App Privacy, Privacy Policy URL, per language:
-      Arabic       https://core2extrem.github.io/athkar-privacy/ios/#ar
-      English (US) https://core2extrem.github.io/athkar-privacy/ios/#en
-
-  HOW TO UPDATE LATER:
-    Edit this file in the GitHub repo (pencil icon, commit). The Pages
-    site refreshes in a minute or two. Bump the "Last updated" date in
-    BOTH the Arabic and the English sections. Editing this file can
-    never affect the Android policy: they are separate documents.
--->
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
@@ -173,7 +124,7 @@
     <a class="lang-switch" href="#en">English version ↓</a>
 
     <h1>سياسة الخصوصية — اذكاري بريميوم</h1>
-    <p class="meta">آخر تحديث: 1 December 2026</p>
+    <p class="meta">آخر تحديث: 6 December 2026</p>
 
     <div class="toc">
       <strong>المحتويات:</strong>
@@ -343,12 +294,17 @@
         <tr>
           <td><strong>فتح ملف من Google Drive</strong><br>www.googleapis.com</td>
           <td>طلب الملف الذي اخترته أنت فقط</td>
-          <td>فتح الملف أو إرفاقه داخل التطبيق (انظر قسم «شيلبي» عن الصلاحية)</td>
+          <td>فتح الملف أو إرفاقه داخل التطبيق (انظر قسم النسخ الاحتياطي السحابي عن الصلاحية)</td>
         </tr>
         <tr>
           <td><strong>الحفظ في سحابتك - فقط عندما تطلبه</strong><br>iCloud Drive · Google Drive (www.googleapis.com)</td>
           <td>الملف الذي تطلب حفظه فقط</td>
           <td>حفظ نسخة منه في مجلد «Athkar» في iCloud Drive الخاص بك، أو في مجلد «Athkar» في Google Drive الخاص بك بنطاق <code>drive.file</code> (يطلب Google موافقتك مرة واحدة)، أو وضعه في ملف على Drive تختاره أنت بنفسك من منتقي Google. ولا يرى التطبيق أي ملف آخر لك في Drive</td>
+        </tr>
+        <tr>
+          <td><strong>أسعار صرف العملات العامة</strong><br>open.er-api.com</td>
+          <td>لا تُرسَل أي بيانات شخصية — أسعار الصرف العامة فقط</td>
+          <td>عرض التقديرات المالية في التطبيق بعملتك المختارة</td>
         </tr>
       </tbody>
     </table>
@@ -390,7 +346,7 @@
       التطبيق مجددًا قبل أي طلب موقعٍ جديد، في كل مرة.
     </p>
 
-    <h2 id="ar-najiz">مساعد ناجز («أدوات الحاسوب») - ليس جهة حكومية</h2>
+    <h2 id="ar-najiz">مساعد ناجز («بنفسج») - ليس جهة حكومية</h2>
     <p>
       <strong>تطبيق اذكاري بريميوم تطبيق مستقل، وليس تابعًا لوزارة العدل ولا لمنصة ناجز ولا لنفاذ ولا لأي جهة حكومية،
       ولا يمثّلها ولا يعمل نيابةً عنها، ولم تعتمده أيٌّ منها.</strong> خدمات ناجز ومعلوماتها مصدرها البوابة الرسمية
@@ -405,8 +361,9 @@
         ومع DeepSeek يُرسَل نص الصفحة وصورة لها سوّد فيها التطبيق على هاتفك كل رقم من خمس خانات أو أكثر (أرقام الهوية والجوال والحسابات) وكل مستند داخل الصفحة وكل صورة كبيرة مُعلَّمة بأنها هوية أو فيها معلومات شخصية مثل رقم بطاقة ائتمان، ولا تُرسَل قيم خانات الهوية، ويذكر DeepSeek أنه يحفظ ما يصله في جمهورية الصين الشعبية.</li>
       <li>أثناء تسجيل الدخول (نفاذ) لا يرى أي ذكاء اصطناعي شيئًا وتنتظر الجلسة، وتسجّل الدخول في صفحة البوابة بنفسك على هاتفك.</li>
       <li>لا يُرسَل أي طلب نهائي إلى المحكمة إلا بعد تأكيدك الصريح.</li>
-      <li>سجل الجلسة (الخطوات والقرارات والإيصالات) يبقى على هاتفك، ولا يغادره إلا مع نسختك الاحتياطية «شيلبي» إن فعّلتها.</li>
+      <li>سجل الجلسة (الخطوات والقرارات والإيصالات) يبقى على هاتفك، ولا يغادره إلا مع نسختك الاحتياطية السحابية إن فعّلتها.</li>
       <li>إذا كتبت بطاقتك البنكية في صفحة أثناء القيادة على هاتفك، تُطلى خانات رقمها ورمز الأمان (CVV) وتاريخ انتهائها بالأسود في كل صورة قبل أن تغادر هاتفك، لأي مزوّد كان؛ ويعرف المساعد فقط أن الخانة معبّأة.</li>
+      <li>على المواقع غير الحكومية، وعند الحاجة لإتمام مهمة بدأتَها، قد يستعين المساعد بمعلومات عامة غير حساسة من محادثتك السابقة على جهازك أو يبحث عن معلومات عامة على الويب؛ ولا تُشارَك أبدًا بيانات الهوية أو الدفع أو كلمات المرور أو الرموز.</li>
       <li>قد يطلب موقع يفتحه المساعد معرفة مكانك (مثل زر «حدد موقعي» في الخرائط). لا يُعطى مكانك إلا بإجابتك أنت: يسألك نظام iOS نفسه باسم الموقع. وإن سمحت تذهب إحداثياتك إلى ذلك الموقع وحده، ولا يجيب المساعد عن هذا السؤال نيابة عنك.</li>
       <li>لا نملك أي خادم يرى هذه الصور أو النصوص.</li>
     </ul>
@@ -415,7 +372,11 @@
       المزوّد الذي اخترته كما سبق، وتسجيل الدخول فيه بيدك أنت.
     </p>
 
-    <h2 id="ar-drive-backup">النسخ الاحتياطي إلى iCloud أو Google Drive («شيلبي»)</h2>
+    <p>
+      <strong>خدمات اختيارية إضافية:</strong> إن ربطت حسابك في X (تويتر) بمفاتيحك أنت فيتصل التطبيق مباشرةً بواجهة X API للنشر أو الرد بموافقتك؛ وإن أرسلت رسالة «ملاحظات» داخل التطبيق فتُرسَل رسالتك فقط إلى بريد الدعم عبر خدمة إرسال البريد.
+    </p>
+
+    <h2 id="ar-drive-backup">النسخ الاحتياطي إلى iCloud أو Google Drive</h2>
     <p>
       يقدّم التطبيق ميزة نسخ احتياطي <strong>اختيارية بالكامل</strong>. وعلى
       iPhone تختار مكانها بمفتاح واحد: iCloud (الافتراضي) أو Google Drive.
@@ -427,7 +388,7 @@
         (التقارير والسير الذاتية وفهارسها)، وبموافقات منفصلة اختيارية
         (مطفأة افتراضياً): سجل محادثات «المستشار»، ومفاتيح API التي أدخلتها،
         و«غرفة التخصيص» (ما يحفظه المستشار عنك على جهازك)، والفيديوهات المولّدة
-        في محادثاتك (مع سجل المحادثات فقط)، و«رسائل أدوات الحاسوب» (سطورك للمساعد
+        في محادثاتك (مع سجل المحادثات فقط)، و«رسائل متصفح بنفسج» (سطورك للمساعد
         أثناء قيادته لموقع وردوده، وقد تحمل تفاصيل قضيتك؛ وبدون هذا الخيار تُستبعَد
         من النسخة كلها، حتى من سجل الجلسة). وما في «غرفة التخصيص» يُرسَل أيضًا
         إلى مزوّد الذكاء الاصطناعي الذي اخترته مع كل رسالة، كتابةً أو صوتًا، ما
@@ -493,7 +454,7 @@
       الإحداثيات المرسلة للخدمات المذكورة أعلاه تُستخدم للإجابة على الطلب نفسه
       فقط ولا نحتفظ بها؛ وتخضع كل خدمة لسياسة الاحتفاظ الخاصة بها. النسخة
       الاحتياطية الاختيارية إلى iCloud أو Google Drive، يدويةً كانت أو تلقائية
-      (انظر قسم «شيلبي» أعلاه)، تُخزَّن في حسابك أنت وتبقى حتى تحذفها بنفسك.
+      (انظر قسم النسخ الاحتياطي السحابي أعلاه)، تُخزَّن في حسابك أنت وتبقى حتى تحذفها بنفسك.
       <strong>إجراء الأمان:</strong> كل طلب يحمل إحداثياتك يُرسَل مشفّراً عبر HTTPS (تشفير أثناء النقل) إلى الخدمات المذكورة أعلاه، ولا يمرّ عبر أي خادم وسيط لنا ولا يُخزَّن لدينا.
     </p>
 
@@ -541,7 +502,7 @@
     <a class="lang-switch" href="#ar">النسخة العربية ↑</a>
 
     <h1>Privacy Policy — Athkari Premium</h1>
-    <p class="meta">Last updated: 1 December 2026</p>
+    <p class="meta">Last updated: 6 December 2026</p>
 
     <div class="toc">
       <strong>Contents:</strong>
@@ -718,12 +679,17 @@
         <tr>
           <td><strong>Opening a file from Google Drive</strong><br>www.googleapis.com</td>
           <td>The request for the file you picked, only</td>
-          <td>Opening or attaching that file in the app (see the &ldquo;Shelby&rdquo; section for the permission)</td>
+          <td>Opening or attaching that file in the app (see the Cloud Backup section for the permission)</td>
         </tr>
         <tr>
           <td><strong>Saving to your own cloud - only when you ask</strong><br>iCloud Drive · Google Drive (www.googleapis.com)</td>
           <td>Only the file you ask to save</td>
           <td>Saving a copy in the &ldquo;Athkar&rdquo; folder of your own iCloud Drive, or in an &ldquo;Athkar&rdquo; folder in your own Google Drive under the <code>drive.file</code> scope (Google asks your consent once), or putting it into a Drive file you pick yourself in Google's picker. The app sees none of your other Drive files</td>
+        </tr>
+        <tr>
+          <td><strong>Public currency exchange rates</strong><br>open.er-api.com</td>
+          <td>No personal data &mdash; public exchange rates only</td>
+          <td>Showing estimated AI usage in your chosen currency</td>
         </tr>
       </tbody>
     </table>
@@ -769,7 +735,7 @@
       location request, every time.
     </p>
 
-    <h2 id="en-najiz">The Najiz assistant (&ldquo;Computer Tools&rdquo;) - not a government entity</h2>
+    <h2 id="en-najiz">The Najiz assistant (&ldquo;Purple Tools&rdquo;) - not a government entity</h2>
     <p>
       <strong>Athkari Premium is an independent app. It is not affiliated with, endorsed by, or acting on behalf of the
       Saudi Ministry of Justice, Najiz, Nafath, or any government entity.</strong> Najiz services and information come
@@ -789,8 +755,9 @@
         on your phone.</li>
       <li>No final submission to the court is sent without your explicit confirmation.</li>
       <li>The session's record (steps, decisions, receipts) stays on your phone and leaves it only with your own
-        &ldquo;Shelby&rdquo; backup, if you turned it on.</li>
+        cloud backup, if you turned it on.</li>
       <li>If you type your bank card into a page while it drives on your phone, its number, security code (CVV) and expiry boxes are painted black in every screenshot before it leaves your phone, for every provider; the assistant only knows the box is filled.</li>
+      <li>On non-government websites, when needed to complete a task you started, the assistant may reference non-sensitive details from your existing conversation on your device or look up general public web information. Sensitive personal credentials, identity numbers, payment details and codes are never shared.</li>
       <li>A website the assistant opens may ask for your location (for example a map's &ldquo;locate me&rdquo;). Your location is given only by your own answer: iOS asks you itself, naming the site. If you allow, your coordinates go to that website only; the assistant never answers this for you.</li>
       <li>We run no server that sees these screenshots or texts.</li>
     </ul>
@@ -799,7 +766,13 @@
       screenshots and text go to the provider you chose as above, and signing in there stays in your hands.
     </p>
 
-    <h2 id="en-drive-backup">Backup to iCloud or Google Drive (&ldquo;Shelby&rdquo;)</h2>
+    <p>
+      <strong>Additional optional services:</strong> If you connect your own X (Twitter) developer keys, the app
+      communicates directly with the X API only when you approve posting or replying. If you submit in-app feedback,
+      only the message you type is relayed to our support inbox.
+    </p>
+
+    <h2 id="en-drive-backup">Backup to iCloud or Google Drive</h2>
     <p>
       The app offers an <strong>entirely optional</strong> backup. On iPhone you
       choose where it lives with one switch: iCloud (the default) or Google
@@ -882,7 +855,7 @@
       Coordinates sent to the services listed above are used to answer that
       request only and are not retained by us; each service is governed by its
       own retention policy. The optional backup to iCloud or Google Drive,
-      manual or automatic (see the &ldquo;Shelby&rdquo; section above), is
+      manual or automatic (see the Cloud Backup section above), is
       stored in <em>your own</em> account and remains until you delete it.
       <strong>Security procedure:</strong> every request that carries your coordinates is transmitted encrypted over HTTPS (encryption in transit) directly to the services listed above — it passes through no intermediary server of ours and is never stored by us.
     </p>
